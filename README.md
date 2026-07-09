@@ -51,4 +51,4 @@ python main.py
 ### Вкладка «Исходное изображение»
 ![alt text](screenshots/image4.png)
 ### Вкладка «Обработка ROI»
-![alt text](screenshots/image5git init.png)
+![alt text](screenshots/image5.png)
